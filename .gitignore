@@ -1,0 +1,14 @@
+# Project guidelines (local only)
+Yönerge.pdf
+
+# Raw and split datasets (must not be committed per guidelines)
+*.csv
+data/
+
+# Local backups and temporary files
+*_yedek.ipynb
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
