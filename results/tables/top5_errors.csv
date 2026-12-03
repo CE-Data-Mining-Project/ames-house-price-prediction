@@ -1,0 +1,6 @@
+Id,Neighborhood,OverallQual,GrLivArea,SaleCondition,SalePrice,Predicted ($),Abs Error ($)
+1299,Edwards,10,5642,Partial,160000,559261.0,399261.0
+219,Crawfor,7,1954,Normal,311500,226904.0,84596.0
+1170,NoRidge,10,3627,Normal,625000,547928.0,77072.0
+14,CollgCr,7,1494,Partial,279500,204977.0,74523.0
+1387,NWAmes,7,2784,Normal,250000,317689.0,67689.0

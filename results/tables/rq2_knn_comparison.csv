@@ -1,0 +1,10 @@
+Setting,Val RMSE ($),Val R2,Time (s)
+"Raw Unscaled, euclidean",39579.0,0.6352,0.0525
+"FE Unscaled, euclidean",38910.0,0.6474,0.0085
+"Z-Score, euclidean",29211.0,0.8013,0.0083
+"Z-Score, manhattan",28373.0,0.8125,0.0227
+"Z-Score, cosine",29573.0,0.7963,0.0123
+"Min-Max, euclidean",35210.0,0.7113,0.0507
+"Min-Max, manhattan",32012.0,0.7614,0.0563
+"Min-Max, cosine",35509.0,0.7064,0.018
+Z-Score + PCA 95% (63 cols),28926.0,0.8052,0.0858

@@ -1,0 +1,6 @@
+Pipeline Variant,Ridge Val RMSE ($),Ridge Val R2,GB Val RMSE ($),GB Val R2,k-NN Val R2
+1. Full Pipeline (All Steps Included),20523.0,0.9019,22174.0,0.8855,0.8088
+2. Without Engineered Features (-16 cols),20549.0,0.9017,21801.0,0.8893,0.7856
+3. Without Target Log Transform (Raw $),26112.0,0.8412,22470.0,0.8824,0.8214
+4. Without Z-Score Scaling (Unscaled),20662.0,0.9006,22174.0,0.8855,0.7171
+5. Raw Base (Only Simple Imputation + One-Hot),27208.0,0.8276,23941.0,0.8665,0.6474

@@ -1,8 +1,7 @@
-# Project guidelines (local only)
-Yönerge.pdf
 
 # Raw and split datasets (must not be committed per guidelines)
 *.csv
+!results/**/*.csv
 data/
 
 # Local backups and temporary files
